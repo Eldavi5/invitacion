@@ -1,0 +1,83 @@
+:root {
+    --bg: #f7f6f3;
+    --card: #ffffff;
+    --text: #0B2545;
+    --accent: #C7A23A;
+    --shadow: 0 6px 18px rgba(11, 37, 69, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#__next {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+.inv-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.inv-card {
+    max-width: 720px;
+    background: var(--card);
+    border-radius: 10px;
+    padding: 48px 56px;
+    box-shadow: var(--shadow);
+    color: var(--text);
+    border: 1px solid rgba(11, 37, 69, 0.06);
+}
+
+.inv-title {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 0.4px;
+}
+
+.inv-greeting {
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+.inv-body {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 14px;
+}
+
+.inv-section {
+    margin-top: 18px;
+}
+
+.inv-sectionTitle {
+    margin: 0;
+    font-size: 16px;
+    color: var(--accent);
+}
+
+.inv-small {
+    margin-top: 6px;
+    font-size: 15px;
+    color: #1f3558;
+    line-height: 1.5;
+}
+
+.inv-closing {
+    margin-top: 28px;
+    font-size: 16px;
+    font-style: italic;
+}

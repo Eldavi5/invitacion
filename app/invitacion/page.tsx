@@ -1,4 +1,3 @@
-import React from "react";
 import Invitacion90 from "../../components/Invitacion90";
 
 export const metadata = {
@@ -7,5 +6,5 @@ export const metadata = {
 };
 
 export default function InvitacionPage() {
-  return <Invitacion90 nombre="Estimado/a Sr./Sra. Pérez" fotoSrc="/juana-portrait.svg" />;
+  return <Invitacion90 nombre="Estimado/a Sr./Sra." backgroundSrc="/FondoRosas.png" />;
 }
